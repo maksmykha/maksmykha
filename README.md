@@ -28,7 +28,7 @@ I am interested in applying mathematical models, optimization techniques, and ma
 | Databases & data engineering | PostgreSQL · SQLite · Apache Airflow · Apache Spark |
 | Application development | .NET · Avalonia UI · FastAPI · Flask |
 | Development & DevOps | Git · GitHub · GitHub Actions · Docker · Docker Compose · Kubernetes · Linux · Maven |
-| IDEs & editors | VS Code · PyCharm · IntelliJ IDEA |
+
 
 ## Interests
 
