@@ -17,7 +17,7 @@ I am interested in applying mathematical models, optimization techniques, and ma
 
 | Area | Tools |
 | --- | --- |
-| Programming | Python · C++ |
+| Programming | Python · C++ · C# · Java |
 | Robotics | ROS 2 · Gazebo · MoveIt · OpenCV |
 | Data science | pandas · Jupyter · Plotly · yfinance |
 | Development | Git · Docker · Linux |
