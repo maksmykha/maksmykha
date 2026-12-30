@@ -17,10 +17,15 @@ I am interested in applying mathematical models, optimization techniques, and ma
 
 | Area | Tools |
 | --- | --- |
-| Programming | Python · C++ · C# · Java |
-| Robotics | ROS 2 · Gazebo · MoveIt · OpenCV |
-| Data science | pandas · Jupyter · Plotly · yfinance |
-| Development | Git · Docker · Linux |
+| Programming languages | Python · C++ · C# · Java |
+| Robotics & computer vision | ROS 2 · Gazebo · MoveIt · OpenCV |
+| Machine learning & scientific computing | NumPy · SciPy · scikit-learn · TensorFlow |
+| Data analysis & visualization | pandas · Jupyter · Matplotlib · Seaborn · Plotly · yfinance |
+| Mathematics & optimization | SymPy · SciPy Optimize · Gurobi · Pyomo |
+| Databases & data engineering | PostgreSQL · SQLite · Apache Airflow · Apache Spark |
+| Application development | .NET · Avalonia UI · FastAPI · Flask |
+| Development & DevOps | Git · GitHub · GitHub Actions · Docker · Docker Compose · Kubernetes · Linux · Maven |
+| IDEs & editors | VS Code · PyCharm · IntelliJ IDEA |
 
 ## Interests
 
