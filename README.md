@@ -1,4 +1,4 @@
-# Hi, I'm @maksmykha
+# Hi,
 
 **Robotics · Machine Learning · Software Engineering**
 
