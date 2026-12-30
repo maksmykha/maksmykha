@@ -1,10 +1,10 @@
 # Hi,
-
+**Robotics · Machine Learning · Data Science · Mathematics & Optimization**
 
 My Name is Maksym.
 I am interested in applying mathematical models, optimization techniques, and machine learning to robotics and data-driven problems.
 
-**Robotics · Machine Learning · Data Science · Mathematics & Optimization**
+
 
 
 ## Featured projects
