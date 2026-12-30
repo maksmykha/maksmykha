@@ -1,8 +1,8 @@
 # Hi,
 
-**Robotics · Machine Learning · Software Engineering**
+**Robotics · Machine Learning · Data Science · Mathematics & Optimization**
 
-I enjoy building software that connects algorithms with practical applications — from robotic simulation and computer vision to data analysis.
+I am interested in applying mathematical models, optimization techniques, and machine learning to robotics and data-driven problems.
 
 ## Featured projects
 
@@ -24,6 +24,8 @@ I enjoy building software that connects algorithms with practical applications �
 
 ## Interests
 
-- Robotics, automation and computer vision
-- Machine learning and applied data science
-- Building reliable, well-documented software
+- Robotics and intelligent systems
+- Machine learning
+- Data science
+- Applied mathematics
+- Mathematical modeling and optimization
